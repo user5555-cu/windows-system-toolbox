@@ -1,0 +1,14 @@
+# Windows 系统垃圾
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+~$*
+
+# 编辑器 / 系统残留
+.vscode/
+.idea/
